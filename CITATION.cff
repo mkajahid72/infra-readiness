@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "infra-readiness: infrastructure-readiness and approvals critical-path analyzer for large development sites"
+abstract: "Critical path analysis with FS/SS/FF relationships and lags, PERT and Monte Carlo schedule risk, agency-level bottleneck aggregation and milestone readiness indices for the enabling works of industrial parks, economic zones and other large development sites."
+authors:
+  - family-names: "Jahid"
+    given-names: "MKA Shahinoor Rahman"
+version: "0.1.0"
+date-released: "2026-12-29"
+license: MIT
+keywords:
+  - critical path method
+  - PERT
+  - Monte Carlo simulation
+  - schedule risk
+  - infrastructure readiness
+  - economic zones
